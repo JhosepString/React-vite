@@ -1,0 +1,27 @@
+body {
+  background: linear-gradient(180deg, #050505, #020202);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.section {
+  border-top: 1px solid rgba(34,211,238,0.15);
+}
+
+.text-secondary {
+  color: #9ca3af !important;
+}
+
+.accent {
+  color: #d946ef;
+}
+
+.cyan {
+  color: #22d3ee;
+}
+
+.glass {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(34,211,238,0.15);
+  box-shadow: 0 0 30px rgba(34,211,238,0.15);
+}

@@ -1,0 +1,108 @@
+/* =======================
+   NAVBAR
+======================= */
+
+.nav-link-custom {
+  position: relative;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #9ca3af;
+  transition: color 0.3s ease;
+}
+
+.nav-link-custom::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background: #22d3ee;
+  transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover {
+  color: #22d3ee;
+}
+
+.nav-link-custom:hover::after {
+  width: 100%;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero-bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(34,211,238,0.15),
+    transparent 60%
+  );
+  z-index: 0;
+}
+
+/* =======================
+   ABOUT IMAGE FRAME
+======================= */
+
+.profile-frame {
+  border: 1px solid rgba(34,211,238,.4);
+  padding: 8px;
+}
+
+/* =======================
+   PROJECTS LIST
+======================= */
+
+.project-item {
+  border-bottom: 1px solid rgba(34,211,238,.25);
+  padding: 1.5rem 0;
+  transition: transform 0.3s ease;
+}
+
+.project-item:hover {
+  transform: translateX(10px);
+}
+
+/* =======================
+   BUTTONS
+======================= */
+
+.btn-outline-info {
+  border-color: #22d3ee;
+  color: #22d3ee;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-info:hover {
+  background: #22d3ee;
+  color: #000;
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer {
+  border-top: 1px solid rgba(34,211,238,.25);
+}
+
+.hero {
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top,
+    rgba(255,255,255,0.04),
+    transparent 70%
+  );
+  pointer-events: none;
+}
